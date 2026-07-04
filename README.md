@@ -1,2 +1,2 @@
 # personal-website-stardance
-This is going to give the aliens our adress.
+This is going to give the aliens our address.
